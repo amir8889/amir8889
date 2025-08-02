@@ -1,0 +1,258 @@
+.discounts-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+/* Hero секция */
+.discounts-hero {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.discounts-hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.discounts-hero-content p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Контент */
+.discounts-content {
+  padding: 4rem 2rem;
+}
+
+.discounts-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.discounts-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.discounts-header h2 {
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.discounts-header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.discounts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.discount-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.discount-card:hover {
+  transform: translateY(-5px);
+}
+
+.discount-image {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.discount-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #e74c3c;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.discount-info {
+  padding: 1.5rem;
+}
+
+.discount-category {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #667eea;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.discount-info h3 {
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.discount-info p {
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.discount-timer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #e74c3c;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+}
+
+.discount-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.discount-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* Информация */
+.discounts-info {
+  padding: 4rem 2rem;
+  background: white;
+}
+
+.info-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.info-container h2 {
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.info-item {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.info-item:hover {
+  transform: translateY(-5px);
+}
+
+.info-item h3 {
+  color: #667eea;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.info-item p {
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .discounts-hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .discounts-hero-content p {
+    font-size: 1rem;
+  }
+
+  .discounts-content {
+    padding: 2rem 1rem;
+  }
+
+  .discounts-header h2 {
+    font-size: 2rem;
+  }
+
+  .discounts-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .discounts-info {
+    padding: 2rem 1rem;
+  }
+
+  .info-container h2 {
+    font-size: 2rem;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .discounts-hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .discount-image {
+    height: 150px;
+  }
+
+  .discount-badge {
+    font-size: 1rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .discount-info {
+    padding: 1rem;
+  }
+
+  .discount-info h3 {
+    font-size: 1.1rem;
+  }
+
+  .discounts-header h2,
+  .info-container h2 {
+    font-size: 1.8rem;
+  }
+} 

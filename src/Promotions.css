@@ -1,0 +1,330 @@
+.promotions-page {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+/* Hero секция */
+.promotions-hero {
+  background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.promotions-hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.promotions-hero-content p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* Контент */
+.promotions-content {
+  padding: 4rem 2rem;
+}
+
+.promotions-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.promotions-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.promotions-header h2 {
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.promotions-header p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.promotions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.promotion-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.promotion-card:hover {
+  transform: translateY(-5px);
+}
+
+.promotion-image {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.promotion-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.promotion-badge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.promotion-info {
+  padding: 1.5rem;
+}
+
+.promotion-info h3 {
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.promotion-info p {
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.promotion-btn {
+  width: 100%;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.promotion-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Программа лояльности */
+.loyalty-section {
+  padding: 4rem 2rem;
+  background: white;
+}
+
+.loyalty-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.loyalty-container h2 {
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.loyalty-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.loyalty-item {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.loyalty-item:hover {
+  transform: translateY(-5px);
+}
+
+.loyalty-icon {
+  color: #f39c12;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.loyalty-item h3 {
+  color: #333;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.loyalty-item p {
+  color: #667eea;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.loyalty-item ul {
+  text-align: left;
+  color: #666;
+  line-height: 1.6;
+}
+
+.loyalty-item li {
+  margin-bottom: 0.5rem;
+}
+
+/* Как участвовать */
+.how-to-section {
+  padding: 4rem 2rem;
+  background: #f8f9fa;
+}
+
+.how-to-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.how-to-container h2 {
+  color: #333;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.how-to-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.how-to-item {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.how-to-item:hover {
+  transform: translateY(-5px);
+}
+
+.step-number {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 auto 1rem;
+}
+
+.how-to-item h3 {
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.how-to-item p {
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .promotions-hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .promotions-hero-content p {
+    font-size: 1rem;
+  }
+
+  .promotions-content {
+    padding: 2rem 1rem;
+  }
+
+  .promotions-header h2 {
+    font-size: 2rem;
+  }
+
+  .promotions-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .loyalty-section,
+  .how-to-section {
+    padding: 2rem 1rem;
+  }
+
+  .loyalty-container h2,
+  .how-to-container h2 {
+    font-size: 2rem;
+  }
+
+  .loyalty-grid,
+  .how-to-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .promotions-hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .promotion-image {
+    height: 150px;
+  }
+
+  .promotion-badge {
+    font-size: 1rem;
+    padding: 0.4rem 0.8rem;
+  }
+
+  .promotion-info {
+    padding: 1rem;
+  }
+
+  .promotion-info h3 {
+    font-size: 1.1rem;
+  }
+
+  .loyalty-item,
+  .how-to-item {
+    padding: 1.5rem;
+  }
+
+  .step-number {
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+
+  .promotions-header h2,
+  .loyalty-container h2,
+  .how-to-container h2 {
+    font-size: 1.8rem;
+  }
+} 
